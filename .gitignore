@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+data/run.log
+data/llm_log*.txt
+
+# Generated runtime artifacts
+runs/
+/clips/
+/screenshots/
+data/tts_output/
+data/realtime_lab/
+data/kf_debug/
+data/killfeed_validation/
+data/demo_scenarios/
+data/test_result*
+data/test_track_result*
+**/*_media/
+*_render*/
+*_check*/
+*dump*
+
+# Local media and private recordings
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+
+# Model weights and exported models
+models/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# Databases and local datasets
+*.db
+*.sqlite
+*.sqlite3
+data/events.json
+data/frame_features.json
+data/mvp_metrics.json
+private/
+datasets/
+
+# Documents and local reports
+*.docx
+*.pdf
+archive/
+data/archive/
+
+# Public screenshot placeholders are allowed; real images are added intentionally.
+docs/screenshots/*
+!docs/screenshots/
+!docs/screenshots/README.md
