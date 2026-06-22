@@ -158,13 +158,23 @@ run_realtime_lab.sh     Launcher для Realtime Lab
 
 ## Скриншоты И Демо
 
-Скриншоты и demo video планируются для будущего обновления.
+Текущие публичные скриншоты показывают интерфейс Realtime Lab, поток оценки событий, evidence-кадр детектора, CV overlays и настройки LLM/TTS.
 
-Текущие placeholders:
+| Обзор Realtime Lab | Оценка момента |
+| --- | --- |
+| ![Обзор Realtime Lab](docs/screenshots/01-realtime-lab-overview.png) | ![Оценка момента](docs/screenshots/02-comment-review-moment.png) |
 
-- `docs/screenshots/README.md`
-- Demo video: не включено в публичный репозиторий.
-- Приватные записи матчей: не включены.
+| Evidence-кадр детектора | CV overlay |
+| --- | --- |
+| ![Evidence-кадр детектора](docs/screenshots/03-detection-evidence-frame.png) | ![CV overlay с killfeed и minimap ROI](docs/screenshots/04-cv-overlay-killfeed.jpg) |
+
+| Настройки LLM и TTS |
+| --- |
+| ![Настройки LLM и TTS](docs/screenshots/05-llm-tts-settings.png) |
+
+Каталог скриншотов находится в [docs/screenshots/README.md](docs/screenshots/README.md).
+
+Demo video и приватные записи матчей не включены в публичный репозиторий.
 
 ## Приватность
 

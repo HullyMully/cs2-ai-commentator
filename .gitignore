@@ -99,3 +99,6 @@ data/archive/
 docs/screenshots/*
 !docs/screenshots/
 !docs/screenshots/README.md
+!docs/screenshots/*.png
+!docs/screenshots/*.jpg
+!docs/screenshots/*.jpeg

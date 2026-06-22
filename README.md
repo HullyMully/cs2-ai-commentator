@@ -158,13 +158,23 @@ Ignored local-only paths include `.env`, `venv/`, generated logs, demo recording
 
 ## Screenshots And Demo
 
-Screenshots and a demo video are planned for a future update.
+The current public screenshots show the Realtime Lab interface, event review flow, detector evidence, CV overlays, and LLM/TTS settings.
 
-Current placeholders:
+| Realtime Lab overview | Comment review moment |
+| --- | --- |
+| ![Realtime Lab overview](docs/screenshots/01-realtime-lab-overview.png) | ![Comment review moment](docs/screenshots/02-comment-review-moment.png) |
 
-- `docs/screenshots/README.md`
-- Demo video: not included in this public repository.
-- Example private recordings: not included.
+| Detection evidence | CV overlay |
+| --- | --- |
+| ![Detection evidence frame](docs/screenshots/03-detection-evidence-frame.png) | ![CV overlay with killfeed and minimap ROI](docs/screenshots/04-cv-overlay-killfeed.jpg) |
+
+| LLM and TTS settings |
+| --- |
+| ![LLM and TTS settings](docs/screenshots/05-llm-tts-settings.png) |
+
+See [docs/screenshots/README.md](docs/screenshots/README.md) for the screenshot catalog.
+
+Demo video and private gameplay recordings are not included in this public repository.
 
 ## Privacy Note
 
